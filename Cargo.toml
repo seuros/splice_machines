@@ -11,7 +11,7 @@ categories = ["no-std"]
 exclude = [".github/", ".release-please-manifest.json", "release-please-config.json"]
 
 [dependencies]
-state-machines = { version = "0.36.1", default-features = false }
+state-machines = { version = ">=0.36.1", default-features = false }
 
 [lints.rust]
 unsafe_code = "deny"
